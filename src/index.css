@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #606200;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #f0f600; /* Electric Yellow */
+  --color-on-primary-container: #6c6f00;
+
+  --color-secondary: #6d4ca8; /* Deep Purple */
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #bf9cff;
+  --color-on-secondary-container: #4f2d88;
+
+  --color-tertiary: #aa3608; /* Burnt Orange */
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #ffe8e2;
+  --color-on-tertiary-container: #bb4216;
+
+  --color-background: #fbf9fa;
+  --color-surface: #fbf9fa;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f3f4;
+  --color-surface-container: #efedee;
+  --color-surface-container-high: #e9e8e9;
+  --color-surface-container-highest: #e4e2e3;
+
+  --color-on-surface: #1b1c1d;
+  --color-on-surface-variant: #484832;
+  
+  --color-outline: #79785f;
+  --color-outline-variant: #c9c8ab;
+
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+  
+  --spacing-gutter: 16px;
+  --spacing-margin-desktop: 32px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface antialiased;
+  }
+}
+
+.zebra-stripe:nth-child(even) {
+  background-color: rgba(96, 98, 0, 0.02);
+}
